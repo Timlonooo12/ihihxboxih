@@ -5,7 +5,7 @@
 <h1 align="center">Ambxs Achievement Unlocker</h1>
 
 <p align="center">
-  <a href="https://github.com/Timlonooo12/ihihxboxih/raw/main/AmbxsAchievementUnlocker.exe"><b>⬇ Télécharger AmbxsAchievementUnlocker.exe</b></a>
+  <a href="https://github.com/Timlonooo12/ihihxboxih/releases/latest/download/AmbxsAchievementUnlocker.exe"><b>⬇ Télécharger AmbxsAchievementUnlocker.exe</b></a>
 </p>
 
 ## Installation
