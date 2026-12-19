@@ -52,7 +52,7 @@ Le build a été compilé et les tests simulés ont réussi. Ces tests ne consti
 Empreinte SHA-256 de l'exe actuel :
 
 ```
-7f0afe566792d5c15cc42bc526df0e8af3a354c30e421548b5d15dc830439d03
+0f5b86948e4a5754a8a314853f74361ab9b9dd1cfb11bc0222704deaf3644e0b
 ```
 
 ## Licence
